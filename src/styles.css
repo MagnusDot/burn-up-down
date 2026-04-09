@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    @apply bg-page;
+  }
+
+  body {
+    @apply min-h-screen min-w-[320px] bg-page font-sans text-text antialiased;
+    background:
+      radial-gradient(circle at top left, rgba(99, 102, 241, 0.18), transparent 30%),
+      radial-gradient(circle at right center, rgba(124, 58, 237, 0.16), transparent 28%),
+      #f8fafc;
+  }
+
+  button,
+  input,
+  select {
+    font: inherit;
+  }
+}
